@@ -1,6 +1,6 @@
 {
   "\u0000plugin-vue:export-helper": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "\u0000vite/modulepreload-polyfill.js": [],
@@ -10,7 +10,7 @@
   "node_modules/@intlify/message-compiler/dist/message-compiler.mjs": [],
   "node_modules/@intlify/shared/dist/shared.mjs": [],
   "node_modules/@shikijs/core/dist/index.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/@shikijs/engine-javascript/dist/engine-compile.mjs": [
     "/archer/assets/engine-javascript-C5_5nIH3.js"
@@ -19,7 +19,7 @@
     "/archer/assets/engine-javascript-C5_5nIH3.js"
   ],
   "node_modules/@shikijs/engine-oniguruma/dist/index.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/@shikijs/engine-oniguruma/dist/wasm-inlined.mjs": [
     "/archer/assets/wasm-CG6Dc4jp.js"
@@ -784,7 +784,7 @@
     "/archer/assets/zig-VOosw3JB.js"
   ],
   "node_modules/@shikijs/primitive/dist/index.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/@shikijs/themes/dist/andromeeda.mjs": [
     "/archer/assets/andromeeda-C4gqWexZ.js"
@@ -982,10 +982,10 @@
     "/archer/assets/vitesse-light-CVO1_9PV.js"
   ],
   "node_modules/@shikijs/types/dist/index.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/@shikijs/vscode-textmate/dist/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/@unhead/vue/dist/client.mjs": [],
   "node_modules/@unhead/vue/dist/shared/vue.Cr7xSEtD.mjs": [],
@@ -995,62 +995,62 @@
   "node_modules/@vue/runtime-dom/dist/runtime-dom.esm-bundler.js": [],
   "node_modules/@vue/shared/dist/shared.esm-bundler.js": [],
   "node_modules/ccount/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/character-entities-html4/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/character-entities-legacy/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/comma-separated-tokens/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/handle/comment.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/handle/doctype.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/handle/element.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/handle/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/handle/raw.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/handle/root.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/handle/text.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/omission/closing.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/omission/omission.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/omission/opening.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-to-html/lib/omission/util/siblings.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hast-util-whitespace/lib/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/hookable/dist/index.mjs": [],
   "node_modules/html-void-elements/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/minisearch/dist/es/index.js": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "node_modules/oniguruma-parser/dist/parser/node-utils.js": [
@@ -1072,55 +1072,55 @@
     "/archer/assets/engine-javascript-C5_5nIH3.js"
   ],
   "node_modules/property-information/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/aria.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/find.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/html.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/normalize.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/svg.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/case-insensitive-transform.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/case-sensitive-transform.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/create.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/defined-info.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/info.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/merge.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/schema.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/util/types.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/xlink.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/xml.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/property-information/lib/xmlns.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/regex-recursion/src/index.js": [
     "/archer/assets/engine-javascript-C5_5nIH3.js"
@@ -1135,52 +1135,52 @@
     "/archer/assets/engine-javascript-C5_5nIH3.js"
   ],
   "node_modules/shiki/dist/bundle-full.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/shiki/dist/chunk-BBjsoOtd.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/shiki/dist/engine-javascript.mjs": [
     "/archer/assets/engine-javascript-C5_5nIH3.js"
   ],
   "node_modules/shiki/dist/engine-oniguruma.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/shiki/dist/index.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/shiki/dist/langs-bundle-full-4noeO3oH.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/shiki/dist/themes.mjs": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/shiki/dist/wasm.mjs": [
     "/archer/assets/wasm-CG6Dc4jp.js"
   ],
   "node_modules/space-separated-tokens/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/stringify-entities/lib/constant/dangerous.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/stringify-entities/lib/core.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/stringify-entities/lib/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/stringify-entities/lib/util/format-smart.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/stringify-entities/lib/util/to-decimal.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/stringify-entities/lib/util/to-hexadecimal.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/stringify-entities/lib/util/to-named.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "node_modules/unhead/dist/client.mjs": [],
   "node_modules/unhead/dist/shared/unhead.B3VbJo7Y.mjs": [],
@@ -1195,487 +1195,487 @@
   "node_modules/vue-router/dist/useApi-DtucMc-S.js": [],
   "node_modules/vue-router/dist/vue-router.js": [],
   "node_modules/zwitch/index.js": [
-    "/archer/assets/index-CLN5936E.js"
+    "/archer/assets/index-BJjkt6LM.js"
   ],
   "src/App.vue?vue&type=script&setup=true&lang.ts": [],
   "src/components/ApiTable.vue": [
-    "/archer/assets/ApiTable-Dn1uenU1.js",
+    "/archer/assets/ApiTable-DKGgku07.js",
     "/archer/assets/ApiTable-Zd4W6-1K.css"
   ],
   "src/components/ApiTable.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/ApiTable-Dn1uenU1.js",
+    "/archer/assets/ApiTable-DKGgku07.js",
     "/archer/assets/ApiTable-Zd4W6-1K.css"
   ],
   "src/components/ApiTable.vue?vue&type=style&index=0&scoped=b5d8fbe6&lang.css": [
-    "/archer/assets/ApiTable-Dn1uenU1.js",
+    "/archer/assets/ApiTable-DKGgku07.js",
     "/archer/assets/ApiTable-Zd4W6-1K.css"
   ],
   "src/components/Callout.vue": [
-    "/archer/assets/Callout-tbZBhzNj.js",
+    "/archer/assets/Callout-CKFwizD9.js",
     "/archer/assets/Callout-wYb3gsUM.css"
   ],
   "src/components/Callout.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/Callout-tbZBhzNj.js",
+    "/archer/assets/Callout-CKFwizD9.js",
     "/archer/assets/Callout-wYb3gsUM.css"
   ],
   "src/components/Callout.vue?vue&type=style&index=0&scoped=a02a1998&lang.css": [
-    "/archer/assets/Callout-tbZBhzNj.js",
+    "/archer/assets/Callout-CKFwizD9.js",
     "/archer/assets/Callout-wYb3gsUM.css"
   ],
   "src/components/CodeBlock.vue": [
-    "/archer/assets/CodeBlock-DpW0-Ojl.js",
+    "/archer/assets/CodeBlock-gMwD-2lL.js",
     "/archer/assets/CodeBlock-2iyy9Bre.css"
   ],
   "src/components/CodeBlock.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/CodeBlock-DpW0-Ojl.js",
+    "/archer/assets/CodeBlock-gMwD-2lL.js",
     "/archer/assets/CodeBlock-2iyy9Bre.css"
   ],
   "src/components/CodeBlock.vue?vue&type=style&index=0&scoped=fc4d3c63&lang.css": [
-    "/archer/assets/CodeBlock-DpW0-Ojl.js",
+    "/archer/assets/CodeBlock-gMwD-2lL.js",
     "/archer/assets/CodeBlock-2iyy9Bre.css"
   ],
   "src/components/FeatureGrid.vue": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/components/FeatureGrid.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/components/FeatureGrid.vue?vue&type=style&index=0&scoped=799cce9a&lang.css": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/components/ImageFigure.vue": [
-    "/archer/assets/ImageFigure-jYfjau9o.js",
+    "/archer/assets/ImageFigure-BwIMr2zw.js",
     "/archer/assets/ImageFigure-oKU7TDy6.css"
   ],
   "src/components/ImageFigure.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/ImageFigure-jYfjau9o.js",
+    "/archer/assets/ImageFigure-BwIMr2zw.js",
     "/archer/assets/ImageFigure-oKU7TDy6.css"
   ],
   "src/components/ImageFigure.vue?vue&type=style&index=0&scoped=d8dc20a2&lang.css": [
-    "/archer/assets/ImageFigure-jYfjau9o.js",
+    "/archer/assets/ImageFigure-BwIMr2zw.js",
     "/archer/assets/ImageFigure-oKU7TDy6.css"
   ],
   "src/components/RankShowcase.vue": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/components/RankShowcase.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/components/RankShowcase.vue?vue&type=style&index=0&scoped=225d6c7e&lang.css": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/components/SearchModal.vue": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/SearchModal.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/SearchModal.vue?vue&type=style&index=0&scoped=423cab37&lang.css": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/Steps.vue": [
-    "/archer/assets/Steps-BDCi_v3R.js",
+    "/archer/assets/Steps-CAPdJ_ej.js",
     "/archer/assets/Steps-CPDkTsCP.css"
   ],
   "src/components/Steps.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/Steps-BDCi_v3R.js",
+    "/archer/assets/Steps-CAPdJ_ej.js",
     "/archer/assets/Steps-CPDkTsCP.css"
   ],
   "src/components/Steps.vue?vue&type=style&index=0&scoped=7eba02b3&lang.css": [
-    "/archer/assets/Steps-BDCi_v3R.js",
+    "/archer/assets/Steps-CAPdJ_ej.js",
     "/archer/assets/Steps-CPDkTsCP.css"
   ],
   "src/components/TheFooter.vue": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/TheFooter.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/TheFooter.vue?vue&type=style&index=0&scoped=4daa2229&lang.css": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/TheNav.vue": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/TheNav.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/TheNav.vue?vue&type=style&index=0&scoped=006f34bc&lang.css": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/components/TheSidebar.vue": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/components/TheSidebar.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/components/TheSidebar.vue?vue&type=style&index=0&scoped=a224077b&lang.css": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/components/TheToc.vue": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/components/TheToc.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/components/TheToc.vue?vue&type=style&index=0&scoped=4387f429&lang.css": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/composables/useHeadings.ts": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/composables/useReveal.ts": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/composables/useSearch.ts": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/composables/useShiki.ts": [
-    "/archer/assets/CodeBlock-DpW0-Ojl.js",
+    "/archer/assets/CodeBlock-gMwD-2lL.js",
     "/archer/assets/CodeBlock-2iyy9Bre.css"
   ],
   "src/content/nav.ts": [
-    "/archer/assets/SearchModal-CQcl8LVt.js",
+    "/archer/assets/SearchModal-B2sF0K72.js",
     "/archer/assets/SearchModal-BLKvViLA.css"
   ],
   "src/content/registry.ts": [],
   "src/i18n/index.ts": [],
   "src/layouts/DocLayout.vue": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/layouts/DocLayout.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/layouts/DocLayout.vue?vue&type=style&index=0&scoped=527d4305&lang.css": [
-    "/archer/assets/DocLayout-CRItKdON.js",
+    "/archer/assets/DocLayout-D_agl0lI.js",
     "/archer/assets/DocLayout-DkkutmyI.css"
   ],
   "src/layouts/HomeLayout.vue": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/layouts/HomeLayout.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/layouts/HomeLayout.vue?vue&type=style&index=0&scoped=7dabe8fa&lang.css": [
-    "/archer/assets/FeatureGrid-BPVzJ5Jw.js",
+    "/archer/assets/FeatureGrid-B14aUkcd.js",
     "/archer/assets/FeatureGrid-CXnQ98lZ.css"
   ],
   "src/main.ts": [],
   "src/pages/en/auto/basic-framework.vue": [
-    "/archer/assets/basic-framework-DQeU__Ex.js"
+    "/archer/assets/basic-framework-BvKDn4R6.js"
   ],
   "src/pages/en/auto/basic-framework.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-framework-DQeU__Ex.js"
+    "/archer/assets/basic-framework-BvKDn4R6.js"
   ],
   "src/pages/en/auto/basics.vue": [
-    "/archer/assets/basics-DK7vdg8s.js"
+    "/archer/assets/basics-CiE70j3c.js"
   ],
   "src/pages/en/auto/basics.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basics-DK7vdg8s.js"
+    "/archer/assets/basics-CiE70j3c.js"
   ],
   "src/pages/en/auto/majsoul/action/advanced-action-discard.vue": [
-    "/archer/assets/advanced-action-discard-1U1Qsd_u.js"
+    "/archer/assets/advanced-action-discard-BtoLUbDp.js"
   ],
   "src/pages/en/auto/majsoul/action/advanced-action-discard.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/advanced-action-discard-1U1Qsd_u.js"
+    "/archer/assets/advanced-action-discard-BtoLUbDp.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-cancel.vue": [
-    "/archer/assets/basic-action-cancel-BWAe7-Tk.js"
+    "/archer/assets/basic-action-cancel-BqQz4rYL.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-cancel.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-cancel-BWAe7-Tk.js"
+    "/archer/assets/basic-action-cancel-BqQz4rYL.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-chii.vue": [
-    "/archer/assets/basic-action-chii-gnycGVoO.js"
+    "/archer/assets/basic-action-chii-SIMG85lr.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-chii.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-chii-gnycGVoO.js"
+    "/archer/assets/basic-action-chii-SIMG85lr.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-discard.vue": [
-    "/archer/assets/basic-action-discard-BAvsZIR5.js"
+    "/archer/assets/basic-action-discard-B1QChW3w.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-discard.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-discard-BAvsZIR5.js"
+    "/archer/assets/basic-action-discard-B1QChW3w.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-gang.vue": [
-    "/archer/assets/basic-action-gang-DTmC2X-D.js"
+    "/archer/assets/basic-action-gang-CZoZkSfg.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-gang.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-gang-DTmC2X-D.js"
+    "/archer/assets/basic-action-gang-CZoZkSfg.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-pon.vue": [
-    "/archer/assets/basic-action-pon-DaW7rtgf.js"
+    "/archer/assets/basic-action-pon-BsgaxhMT.js"
   ],
   "src/pages/en/auto/majsoul/action/basic-action-pon.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-pon-DaW7rtgf.js"
+    "/archer/assets/basic-action-pon-BsgaxhMT.js"
   ],
   "src/pages/en/auto/majsoul/action_type/basic-action-type.vue": [
-    "/archer/assets/basic-action-type-CRwt8Fce.js"
+    "/archer/assets/basic-action-type-DOt27XR6.js"
   ],
   "src/pages/en/auto/majsoul/action_type/basic-action-type.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-type-CRwt8Fce.js"
+    "/archer/assets/basic-action-type-DOt27XR6.js"
   ],
   "src/pages/en/auto/majsoul/actions/basic-action-majsoul.vue": [
-    "/archer/assets/basic-action-majsoul-CiffPO6r.js"
+    "/archer/assets/basic-action-majsoul-Djci0-zC.js"
   ],
   "src/pages/en/auto/majsoul/actions/basic-action-majsoul.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-majsoul-CiffPO6r.js"
+    "/archer/assets/basic-action-majsoul-Djci0-zC.js"
   ],
   "src/pages/en/auto/majsoul/event/advanced-event-login.vue": [
-    "/archer/assets/advanced-event-login-Cx6Eu10a.js"
+    "/archer/assets/advanced-event-login-DmHR1nml.js"
   ],
   "src/pages/en/auto/majsoul/event/advanced-event-login.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/advanced-event-login-Cx6Eu10a.js"
+    "/archer/assets/advanced-event-login-DmHR1nml.js"
   ],
   "src/pages/en/auto/majsoul/event/basic-event-login.vue": [
-    "/archer/assets/basic-event-login-CuAxNs7m.js"
+    "/archer/assets/basic-event-login-BFkaGQOe.js"
   ],
   "src/pages/en/auto/majsoul/event/basic-event-login.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-event-login-CuAxNs7m.js"
+    "/archer/assets/basic-event-login-BFkaGQOe.js"
   ],
   "src/pages/en/auto/majsoul/gamestate/basic-gamestate.vue": [
-    "/archer/assets/basic-gamestate-CHFUxRB8.js"
+    "/archer/assets/basic-gamestate-Qn8YY4VW.js"
   ],
   "src/pages/en/auto/majsoul/gamestate/basic-gamestate.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-gamestate-CHFUxRB8.js"
+    "/archer/assets/basic-gamestate-Qn8YY4VW.js"
   ],
   "src/pages/en/auto/majsoul/lq/basic-lq.vue": [
-    "/archer/assets/basic-lq-CJGgZD68.js"
+    "/archer/assets/basic-lq-BSsv1k2J.js"
   ],
   "src/pages/en/auto/majsoul/lq/basic-lq.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-lq-CJGgZD68.js"
+    "/archer/assets/basic-lq-BSsv1k2J.js"
   ],
   "src/pages/en/auto/majsoul/tile/basic-tile.vue": [
-    "/archer/assets/basic-tile-BFAo68et.js"
+    "/archer/assets/basic-tile-CR3VPk6d.js"
   ],
   "src/pages/en/auto/majsoul/tile/basic-tile.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-tile-BFAo68et.js"
+    "/archer/assets/basic-tile-CR3VPk6d.js"
   ],
   "src/pages/en/auto/migration.vue": [
-    "/archer/assets/migration-B2lYhJ78.js"
+    "/archer/assets/migration-Dkv8DHRC.js"
   ],
   "src/pages/en/auto/migration.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/migration-B2lYhJ78.js"
+    "/archer/assets/migration-Dkv8DHRC.js"
   ],
   "src/pages/en/auto/riichicity/basic-riichicity.vue": [
-    "/archer/assets/basic-riichicity-DFcuJy4Y.js"
+    "/archer/assets/basic-riichicity-Dv3ABHsS.js"
   ],
   "src/pages/en/auto/riichicity/basic-riichicity.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-riichicity-DFcuJy4Y.js"
+    "/archer/assets/basic-riichicity-Dv3ABHsS.js"
   ],
   "src/pages/en/guide/about.vue": [
-    "/archer/assets/about-DeHM1ZBP.js"
+    "/archer/assets/about-1WxqhUA3.js"
   ],
   "src/pages/en/guide/about.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/about-DeHM1ZBP.js"
+    "/archer/assets/about-1WxqhUA3.js"
   ],
   "src/pages/en/guide/contact-us.vue": [
-    "/archer/assets/contact-us-Bmlk1UxJ.js"
+    "/archer/assets/contact-us-BaLXkRBr.js"
   ],
   "src/pages/en/guide/contact-us.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/contact-us-Bmlk1UxJ.js"
+    "/archer/assets/contact-us-BaLXkRBr.js"
   ],
   "src/pages/en/guide/faq.vue": [
-    "/archer/assets/faq-C1lDyfKb.js"
+    "/archer/assets/faq-CiQ6jgNR.js"
   ],
   "src/pages/en/guide/faq.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/faq-C1lDyfKb.js"
+    "/archer/assets/faq-CiQ6jgNR.js"
   ],
   "src/pages/en/guide/get-started.vue": [
-    "/archer/assets/get-started-DBH03vTi.js"
+    "/archer/assets/get-started-Svw9Y-MT.js"
   ],
   "src/pages/en/guide/get-started.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/get-started-DBH03vTi.js"
+    "/archer/assets/get-started-Svw9Y-MT.js"
   ],
   "src/pages/en/guide/open-api.vue": [
-    "/archer/assets/open-api-l5QMcl2o.js"
+    "/archer/assets/open-api-CdfMT2UL.js"
   ],
   "src/pages/en/guide/open-api.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/open-api-l5QMcl2o.js"
+    "/archer/assets/open-api-CdfMT2UL.js"
   ],
   "src/pages/en/home.vue": [
-    "/archer/assets/home-5mw61VL-.js"
+    "/archer/assets/home-CVmTPWpw.js"
   ],
   "src/pages/en/home.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/home-5mw61VL-.js"
+    "/archer/assets/home-CVmTPWpw.js"
   ],
   "src/pages/en/tenhou/basic-room-mortal.vue": [
-    "/archer/assets/basic-room-mortal-DrkISV5Z.js"
+    "/archer/assets/basic-room-mortal-Ccc0e7mp.js"
   ],
   "src/pages/en/tenhou/basic-room-mortal.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-room-mortal-DrkISV5Z.js"
+    "/archer/assets/basic-room-mortal-Ccc0e7mp.js"
   ],
   "src/pages/zh/auto/basic-framework.vue": [
-    "/archer/assets/basic-framework-CQlTPlua.js"
+    "/archer/assets/basic-framework-gGKGI9zu.js"
   ],
   "src/pages/zh/auto/basic-framework.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-framework-CQlTPlua.js"
+    "/archer/assets/basic-framework-gGKGI9zu.js"
   ],
   "src/pages/zh/auto/basics.vue": [
-    "/archer/assets/basics-DYP0qkfB.js"
+    "/archer/assets/basics-CNn__YlO.js"
   ],
   "src/pages/zh/auto/basics.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basics-DYP0qkfB.js"
+    "/archer/assets/basics-CNn__YlO.js"
   ],
   "src/pages/zh/auto/majsoul/action/advanced-action-discard.vue": [
-    "/archer/assets/advanced-action-discard-DWdp1H8d.js"
+    "/archer/assets/advanced-action-discard-DqiIizhZ.js"
   ],
   "src/pages/zh/auto/majsoul/action/advanced-action-discard.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/advanced-action-discard-DWdp1H8d.js"
+    "/archer/assets/advanced-action-discard-DqiIizhZ.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-cancel.vue": [
-    "/archer/assets/basic-action-cancel-DCCGA8Db.js"
+    "/archer/assets/basic-action-cancel-CQ175gC1.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-cancel.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-cancel-DCCGA8Db.js"
+    "/archer/assets/basic-action-cancel-CQ175gC1.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-chii.vue": [
-    "/archer/assets/basic-action-chii-D4ApucR4.js"
+    "/archer/assets/basic-action-chii-DOtClU50.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-chii.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-chii-D4ApucR4.js"
+    "/archer/assets/basic-action-chii-DOtClU50.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-discard.vue": [
-    "/archer/assets/basic-action-discard-DIZ9z8CD.js"
+    "/archer/assets/basic-action-discard-B-nm_QP7.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-discard.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-discard-DIZ9z8CD.js"
+    "/archer/assets/basic-action-discard-B-nm_QP7.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-gang.vue": [
-    "/archer/assets/basic-action-gang-8esXeaB9.js"
+    "/archer/assets/basic-action-gang-DRLpudkp.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-gang.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-gang-8esXeaB9.js"
+    "/archer/assets/basic-action-gang-DRLpudkp.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-pon.vue": [
-    "/archer/assets/basic-action-pon-UvhBcTIV.js"
+    "/archer/assets/basic-action-pon-QdzaSTx7.js"
   ],
   "src/pages/zh/auto/majsoul/action/basic-action-pon.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-pon-UvhBcTIV.js"
+    "/archer/assets/basic-action-pon-QdzaSTx7.js"
   ],
   "src/pages/zh/auto/majsoul/action_type/basic-action-type.vue": [
-    "/archer/assets/basic-action-type-CKdWU9_8.js"
+    "/archer/assets/basic-action-type-CS66OsX6.js"
   ],
   "src/pages/zh/auto/majsoul/action_type/basic-action-type.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-type-CKdWU9_8.js"
+    "/archer/assets/basic-action-type-CS66OsX6.js"
   ],
   "src/pages/zh/auto/majsoul/actions/basic-action-majsoul.vue": [
-    "/archer/assets/basic-action-majsoul-znAp4mhS.js"
+    "/archer/assets/basic-action-majsoul-BLl-0Dld.js"
   ],
   "src/pages/zh/auto/majsoul/actions/basic-action-majsoul.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-action-majsoul-znAp4mhS.js"
+    "/archer/assets/basic-action-majsoul-BLl-0Dld.js"
   ],
   "src/pages/zh/auto/majsoul/event/advanced-event-login.vue": [
-    "/archer/assets/advanced-event-login-DsmKIiHp.js"
+    "/archer/assets/advanced-event-login-D5Zlw7RJ.js"
   ],
   "src/pages/zh/auto/majsoul/event/advanced-event-login.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/advanced-event-login-DsmKIiHp.js"
+    "/archer/assets/advanced-event-login-D5Zlw7RJ.js"
   ],
   "src/pages/zh/auto/majsoul/event/basic-event-login.vue": [
-    "/archer/assets/basic-event-login-CIILfv4J.js"
+    "/archer/assets/basic-event-login-BW-KntCe.js"
   ],
   "src/pages/zh/auto/majsoul/event/basic-event-login.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-event-login-CIILfv4J.js"
+    "/archer/assets/basic-event-login-BW-KntCe.js"
   ],
   "src/pages/zh/auto/majsoul/gamestate/basic-gamestate.vue": [
-    "/archer/assets/basic-gamestate-yh_OHU7g.js"
+    "/archer/assets/basic-gamestate-uzcAUTrL.js"
   ],
   "src/pages/zh/auto/majsoul/gamestate/basic-gamestate.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-gamestate-yh_OHU7g.js"
+    "/archer/assets/basic-gamestate-uzcAUTrL.js"
   ],
   "src/pages/zh/auto/majsoul/lq/basic-lq.vue": [
-    "/archer/assets/basic-lq-Ujx9vjQN.js"
+    "/archer/assets/basic-lq-Hfta5e6a.js"
   ],
   "src/pages/zh/auto/majsoul/lq/basic-lq.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-lq-Ujx9vjQN.js"
+    "/archer/assets/basic-lq-Hfta5e6a.js"
   ],
   "src/pages/zh/auto/majsoul/tile/basic-tile.vue": [
-    "/archer/assets/basic-tile-CgSU77BS.js"
+    "/archer/assets/basic-tile-Cr67IPGh.js"
   ],
   "src/pages/zh/auto/majsoul/tile/basic-tile.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-tile-CgSU77BS.js"
+    "/archer/assets/basic-tile-Cr67IPGh.js"
   ],
   "src/pages/zh/auto/migration.vue": [
-    "/archer/assets/migration-B76lNdHs.js"
+    "/archer/assets/migration-I4pFid6-.js"
   ],
   "src/pages/zh/auto/migration.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/migration-B76lNdHs.js"
+    "/archer/assets/migration-I4pFid6-.js"
   ],
   "src/pages/zh/auto/riichicity/basic-riichicity.vue": [
-    "/archer/assets/basic-riichicity-D18oipap.js"
+    "/archer/assets/basic-riichicity-B5phz26y.js"
   ],
   "src/pages/zh/auto/riichicity/basic-riichicity.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-riichicity-D18oipap.js"
+    "/archer/assets/basic-riichicity-B5phz26y.js"
   ],
   "src/pages/zh/guide/about.vue": [
-    "/archer/assets/about-AWPLGPdN.js"
+    "/archer/assets/about-B-wo_VUL.js"
   ],
   "src/pages/zh/guide/about.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/about-AWPLGPdN.js"
+    "/archer/assets/about-B-wo_VUL.js"
   ],
   "src/pages/zh/guide/contact-us.vue": [
-    "/archer/assets/contact-us-0APLlvde.js"
+    "/archer/assets/contact-us-BbNokU-A.js"
   ],
   "src/pages/zh/guide/contact-us.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/contact-us-0APLlvde.js"
+    "/archer/assets/contact-us-BbNokU-A.js"
   ],
   "src/pages/zh/guide/faq.vue": [
-    "/archer/assets/faq-Cd26MGBV.js"
+    "/archer/assets/faq-DgksbRed.js"
   ],
   "src/pages/zh/guide/faq.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/faq-Cd26MGBV.js"
+    "/archer/assets/faq-DgksbRed.js"
   ],
   "src/pages/zh/guide/get-started.vue": [
-    "/archer/assets/get-started-Bb5CmJl4.js"
+    "/archer/assets/get-started-DKKeCvjL.js"
   ],
   "src/pages/zh/guide/get-started.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/get-started-Bb5CmJl4.js"
+    "/archer/assets/get-started-DKKeCvjL.js"
   ],
   "src/pages/zh/guide/open-api.vue": [
-    "/archer/assets/open-api-BHTK_ZMf.js"
+    "/archer/assets/open-api-64yvTHhP.js"
   ],
   "src/pages/zh/guide/open-api.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/open-api-BHTK_ZMf.js"
+    "/archer/assets/open-api-64yvTHhP.js"
   ],
   "src/pages/zh/home.vue": [
-    "/archer/assets/home-DNA5PMru.js"
+    "/archer/assets/home-D9mBm2CZ.js"
   ],
   "src/pages/zh/home.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/home-DNA5PMru.js"
+    "/archer/assets/home-D9mBm2CZ.js"
   ],
   "src/pages/zh/tenhou/basic-room-mortal.vue": [
-    "/archer/assets/basic-room-mortal-BBS2PlPe.js"
+    "/archer/assets/basic-room-mortal-BPAqzD_M.js"
   ],
   "src/pages/zh/tenhou/basic-room-mortal.vue?vue&type=script&setup=true&lang.ts": [
-    "/archer/assets/basic-room-mortal-BBS2PlPe.js"
+    "/archer/assets/basic-room-mortal-BPAqzD_M.js"
   ],
   "src/router/index.ts": [],
   "src/theme/index.css": []
